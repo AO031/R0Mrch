@@ -1,0 +1,14 @@
+#include <ntifs.h>
+
+
+VOID DriverUnload(PDRIVER_OBJECT driverObj) {
+
+}
+
+NTSTATUS DriverEntry(PDRIVER_OBJECT driverObj, PUNICODE_STRING regPath) {
+	NTSTATUS st = STATUS_SUCCESS;
+
+	driverObj->DriverUnload = DriverUnload;
+
+	return st;
+}

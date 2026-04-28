@@ -5,13 +5,13 @@
 #define DEVICE_NAME "\\\\.\\MySegmentDevice"
 #define IOCTL_SEGMENT_DESCRIPTOR_DATA CTL_CODE(FILE_DEVICE_UNKNOWN,0x800,METHOD_BUFFERED,FILE_ANY_ACCESS)
 
-
 #pragma pack(push, 1)
 typedef struct _GDTR {
 	USHORT Limit;
 	ULONG Base;  
 } GDTR,*PGDTR;
 #pragma pack(pop)
+
 
 int main() {
 	GDTR gdtr = { 0 };
@@ -61,7 +61,7 @@ int main() {
 	for (ULONG i = 0; i < byteReturn / 8; i++) {
 		if (gdtBuffer[i]) printf("+%02X %llX\n", i * 8, gdtBuffer[i]);
 	}
-
+	
 ret:
 	if (hDevice) CloseHandle(hDevice);
 	system("pause");

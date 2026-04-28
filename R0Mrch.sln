@@ -9,6 +9,8 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SegmentDescriptorDevice", "
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "SegmentDescriptorApplication", "SegmentDescriptorApplication\SegmentDescriptorApplication.vcxproj", "{88CF7790-08F6-4D00-8E9F-13097D66993A}"
 EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "PagingMap", "PagingMap\PagingMap.vcxproj", "{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|ARM = Debug|ARM
@@ -81,6 +83,30 @@ Global
 		{88CF7790-08F6-4D00-8E9F-13097D66993A}.Release|x64.Build.0 = Release|x64
 		{88CF7790-08F6-4D00-8E9F-13097D66993A}.Release|x86.ActiveCfg = Release|Win32
 		{88CF7790-08F6-4D00-8E9F-13097D66993A}.Release|x86.Build.0 = Release|Win32
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Debug|ARM.ActiveCfg = Debug|ARM
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Debug|ARM.Build.0 = Debug|ARM
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Debug|ARM.Deploy.0 = Debug|ARM
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Debug|ARM64.ActiveCfg = Debug|ARM64
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Debug|ARM64.Build.0 = Debug|ARM64
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Debug|ARM64.Deploy.0 = Debug|ARM64
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Debug|x64.ActiveCfg = Debug|x64
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Debug|x64.Build.0 = Debug|x64
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Debug|x64.Deploy.0 = Debug|x64
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Debug|x86.ActiveCfg = Debug|Win32
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Debug|x86.Build.0 = Debug|Win32
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Debug|x86.Deploy.0 = Debug|Win32
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Release|ARM.ActiveCfg = Release|ARM
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Release|ARM.Build.0 = Release|ARM
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Release|ARM.Deploy.0 = Release|ARM
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Release|ARM64.ActiveCfg = Release|ARM64
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Release|ARM64.Build.0 = Release|ARM64
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Release|ARM64.Deploy.0 = Release|ARM64
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Release|x64.ActiveCfg = Release|x64
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Release|x64.Build.0 = Release|x64
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Release|x64.Deploy.0 = Release|x64
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Release|x86.ActiveCfg = Release|Win32
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Release|x86.Build.0 = Release|Win32
+		{2305C94D-B829-48A9-B6FE-6C762ABD9EA7}.Release|x86.Deploy.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
